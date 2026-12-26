@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nikolaou1982/mlclustering",
+  "title": "mlclustering.com MCP",
+  "description": "Hosted MCP for tabular ML, clustering, forecasting, and pipelines on mlclustering.com",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.mlclustering.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/nikolaou1982/mlclustering-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ml-mcp-hgwfutt4ja-uc.a.run.app/mcp"
+    }
+  ]
+}
